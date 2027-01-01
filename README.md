@@ -5,16 +5,12 @@
 [![Transformers](https://img.shields.io/badge/Transformers-5.27-FFD21E?logo=huggingface&logoColor=black)](https://github.com/huggingface/transformers)
 [![Qwen](https://img.shields.io/badge/Qwen3-0.6B--Base-615CED?logo=qwen&logoColor=white)](https://huggingface.co/Qwen/Qwen3-0.6B-Base)
 
-![MathQwen-0.6B](./outputs_full/banner.png)
+![MathQwen-0.6B](./assets/banner.png)
 
 **MathQwen-0.6B** is a small language model for English math word problems and everyday instructions.
 It was fine-tuned on [Qwen3-0.6B-Base](https://huggingface.co/Qwen/Qwen3-0.6B-Base) using 69,888 examples
 from [Qwen4-35B-A3B-Math-Distill](https://huggingface.co/datasets/Soulitude/Qwen4-35B-A3B-Math-Distill)
 and [Alpaca-Cleaned](https://huggingface.co/datasets/yahma/alpaca-cleaned).
-
-- **Language:** Multilingual
-- **License:** [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)
-- **Base Model:** Qwen/Qwen3-0.6B-Base
 
 This repository contains the model's training code. The model weights are hosted
 on [Soulitude/MathQwen-0.6B-GGUF](https://huggingface.co/Soulitude/MathQwen-0.6B-GGUF)
@@ -107,7 +103,7 @@ Only assistant response tokens, including the EOS token, contribute to the train
 >
 > **Answer:** Maya has 19 pencils left.
 >
-> \\(\boxed{19}\\)
+> $\boxed{19}$
 
 ### Creative Writing
 
