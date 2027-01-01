@@ -1,0 +1,3 @@
+torch==2.16.0+cu135
+transformers==5.27.1
+tqdm==4.70.2
