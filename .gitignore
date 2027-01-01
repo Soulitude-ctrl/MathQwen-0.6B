@@ -1,0 +1,16 @@
+# PyCharm
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Environment variables
+.env
